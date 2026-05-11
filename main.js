@@ -1,7 +1,7 @@
-import './tailwind.css'
+// import './tailwind.css'
 
 
-const navBtn = document.querySelector("menu");
+const navBtn = document.querySelector("#menu");
 const menuBar = document.querySelector('[role="menubar"]');
 
 navBtn.addEventListener("click", ()=>{
